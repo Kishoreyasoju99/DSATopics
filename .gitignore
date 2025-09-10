@@ -1,0 +1,27 @@
+# Ignore Visual Studio temporary files, build results, and personal settings
+.vs/
+*.user
+*.suo
+
+# Ignore build results
+bin/
+obj/
+[Bb]uild/
+[Bb]uilds/
+
+# Ignore NuGet packages
+*.nupkg
+*.snupkg
+packages/
+*.nuspec
+
+# Ignore other files
+*.log
+*.tlog
+*.cache
+*.pdb
+*.tmp
+
+# Ignore Rider & VSCode files if applicable
+.idea/
+.vscode/
